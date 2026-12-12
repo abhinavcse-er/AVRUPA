@@ -411,3 +411,60 @@ textarea:focus{background:#0d192e;border-color:#8098ff;box-shadow:0 0 0 4px #708
 .question-pagination>span{font-size:10px;color:#9eafc8}
 .question-pagination .primary{padding:9px 12px;font-size:10px}
 @media(max-width:650px){.bank-sources{padding:12px}.bank-sources>div{display:grid;grid-template-columns:1fr}.question-pagination{align-items:stretch;flex-direction:column}.question-pagination .primary{justify-content:center}}
+
+
+/* Login key and lock interaction */
+.unlock-scene{position:relative;isolation:isolate;width:154px;height:132px;margin:0 auto 16px;display:grid;place-items:center}
+.unlock-orbit{position:absolute;border:1px solid #8ca4ff24;border-radius:50%;pointer-events:none}
+.unlock-orbit.orbit-a{width:116px;height:116px;box-shadow:0 0 0 13px #8ca4ff08,0 0 36px #718bff20}
+.unlock-orbit.orbit-b{width:148px;height:148px;border-style:dashed;animation:orbitSpin 22s linear infinite}
+.unlock-lock{position:absolute;z-index:2;top:23px;left:50%;display:flex;align-items:center;flex-direction:column;transform:translateX(-50%);filter:drop-shadow(0 10px 16px #0005)}
+.lock-shackle{width:39px;height:37px;border:5px solid #a8baff;border-bottom:0;border-radius:22px 22px 0 0;transform:translateY(8px);transform-origin:75% 85%}
+.lock-body{width:66px;height:56px;display:grid;place-items:center;border:1px solid #91a7ff;border-radius:14px;background:linear-gradient(145deg,#637fe9,#334cae 74%);color:#f6f8ff;box-shadow:0 12px 26px #314ca75c,0 1px 0 #ffffff66 inset,0 -5px 10px #23357e66 inset}
+.unlock-key{position:absolute;z-index:3;top:58px;left:calc(50% + 23px);color:#8ce5dc;filter:drop-shadow(0 4px 9px #4cc9c066);transform:rotate(-35deg);animation:keyHover 2.6s ease-in-out infinite}
+.unlock-caption{position:absolute;bottom:-1px;left:0;right:0;text-align:center;color:#91a6d1;font-size:8px;font-weight:850;letter-spacing:1.2px}
+.unlock-scene.is-unlocking .unlock-lock{animation:unlockOpen .9s cubic-bezier(.2,.8,.2,1) forwards}
+.unlock-scene.is-unlocking .lock-shackle{animation:shackleOpen .68s .12s cubic-bezier(.2,.8,.2,1) forwards}
+.unlock-scene.is-unlocking .unlock-key{animation:keyTurn .68s ease-in-out forwards}
+.unlock-scene.is-unlocking .unlock-orbit{animation:unlockGlow .9s ease-out forwards}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes keyHover{0%,100%{transform:translate(0,0) rotate(-35deg)}50%{transform:translate(3px,-5px) rotate(-28deg)}}
+@keyframes keyTurn{0%{transform:translate(0,0) rotate(-35deg);opacity:1}45%{transform:translate(-13px,0) rotate(4deg);opacity:1}100%{transform:translate(27px,-6px) rotate(42deg);opacity:0}}
+@keyframes shackleOpen{0%{transform:translateY(8px) rotate(0)}100%{transform:translate(9px,1px) rotate(27deg)}}
+@keyframes unlockOpen{0%{transform:translateX(-50%) translateY(0) rotate(0)}45%{transform:translateX(-50%) translateY(-2px) rotate(-7deg)}100%{transform:translateX(-50%) translateY(-11px) rotate(0)}}
+@keyframes unlockGlow{0%{opacity:.4;transform:scale(.9)}70%{opacity:1;transform:scale(1.12)}100%{opacity:.15;transform:scale(1.24)}}
+.key-input .key-visibility{width:27px;height:27px;flex:0 0 27px;display:grid;place-items:center;padding:0;border:0;border-radius:7px;background:transparent;color:#91a6ce;transition:background .2s,color .2s}
+.key-input .key-visibility:hover{background:#263a5d;color:#fff}
+.key-error{margin:-7px 0 13px;color:#ff9eae;font-size:10px;line-height:1.5}
+.gate .primary:disabled{opacity:.82;cursor:wait;transform:none}
+.unlock-scene.is-unlocking~.brand-mark{animation:brandFlash .8s ease-out both}
+@keyframes brandFlash{0%{box-shadow:0 12px 27px #4e6ce044}55%{box-shadow:0 0 0 8px #6b8fff20,0 0 38px #6b8fff88}100%{box-shadow:0 12px 27px #4e6ce044}}
+
+/* Always-visible portal lock control */
+.lock-action{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px;padding:0 11px;border:1px solid #435779;border-radius:9px;background:linear-gradient(145deg,#1a2a47,#111d33);color:#c5d2eb;font-size:10px;font-weight:750;transition:transform .2s,border-color .2s,color .2s,background .2s;white-space:nowrap}
+.lock-action svg{color:#9eb2ec}
+.lock-action:hover{transform:translateY(-1px);border-color:#91a8e8;color:#fff;background:#203657}
+.lock-action:active{transform:scale(.97)}
+
+/* Distinct subject pictograms */
+.subject-icon{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-radius .25s}
+.subject-icon:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#ffffff20,transparent 48%,#0002);pointer-events:none}
+.subject-icon svg{position:relative;z-index:1;filter:drop-shadow(0 2px 3px #0004);transition:transform .28s}
+.subject-card:hover .subject-icon{transform:translateY(-2px) rotate(-3deg);border-radius:15px;box-shadow:0 9px 19px #0005,0 0 0 1px #ffffff1a inset}
+.subject-card:hover .subject-icon svg{transform:scale(1.1) rotate(3deg)}
+.subject-tabs button{display:inline-flex;align-items:center;gap:7px}
+.subject-tabs button svg{flex:0 0 auto;opacity:.84}
+.subject-tabs button.selected svg{opacity:1}
+@media(max-width:650px){
+ .header-right{font-size:0;gap:7px}
+ .study-space-label{display:none}
+ .lock-action{width:34px;height:34px;min-height:34px;padding:0;border-radius:10px}
+ .lock-action span{display:none}
+ .avatar{margin-left:0}
+ .unlock-scene{width:144px;height:124px;margin-bottom:13px}
+ .gate-card{padding:31px 25px 29px}
+ .key-input{gap:8px;padding:13px}
+}
+@media(prefers-reduced-motion:reduce){
+ .unlock-orbit.orbit-b,.unlock-key{animation:none!important}
+}
