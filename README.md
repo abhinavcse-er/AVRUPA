@@ -24,9 +24,11 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- A 500-question curated objective bank across six Arts subjects: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83.
-- Every question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
+- A 500-question initial curated objective bank across six Arts subjects: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83.
+- The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
+- Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
+- Multi-site chapter-wise PYQ/objective archive links, including Shiwam's Classes, BiharStudySync, BSEB Portal, ReadEsy and multi-year paper archives.
 - Quick-practice mode with instant feedback and chapter/topic filters.
 - Shuffled 20-question timed mini-mocks drawn from the currently selected subject/topic or the full bank.
 - Result summary, accuracy percentage, answer review and explanations.
@@ -73,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They were used as supplementary references for chapter coverage and question style. PragyaPath's 500 questions are curated/reworked practice questions and are not represented as 500 exact official previous-year questions.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions currently stored locally in PragyaPath. The current 500 local questions are curated practice; they are not represented as 500 exact official previous-year questions. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## Run locally
 
