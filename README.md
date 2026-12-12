@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 254 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, 10 from 2018 Annual, 6 from 2017 Annual, and 4 from 2016 Annual), bringing the current local total to **754** (History **337**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 258 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, 10 from 2018 Annual, 6 from 2017 Annual, 4 from 2016 Annual, and 4 from 2015 Annual), bringing the current local total to **758** (History **341**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 754 local questions comprise the original 500-question curated practice bank plus 254 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 758 local questions comprise the original 500-question curated practice bank plus 258 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -182,6 +182,17 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Cross-check references: [Archaeological Survey of India – Qutb Minar](https://asi.nic.in/pages/WorldHeritageQutbMinar), [history of Akbar and Bairam Khan's regency](https://www.egyankosh.ac.in/bitstream/123456789/22068/1/Unit-21.pdf), [IGNCA – Elizabeth I's Company charter, 31 December 1600](https://ignca.gov.in/Asi_data/13961.pdf), and [Press Information Bureau – C. Rajagopalachari](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082870&lang=2&noshow=1&reg=48).
 - Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
 - Current count after Batch 10: **History 337 / 500**; **754 questions** across all six subjects. The 500-per-subject target is still in progress.
+
+## History PYQ batch 11
+
+- Added **4 chapter-wise History PYQ adaptations** in `src/history-pyq-2015.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2015 – History (321)](https://www.bsebstudy.com/papers/bihar-board-class-12-history-2015.pdf).
+- Original question numbers represented: 8, 9, 30, 32.
+- Added facts: meaning of janapada; punch-marked coin metals; the year of the Cornwallis Code; the announcement to move the capital from Calcutta to Delhi.
+- The unclear OCR wording in Q7 and repeated Santhal-revolt leader/year, Poona Pact, Al-Biruni, Goa, and existing Mughal/Harappan facts were deliberately not imported.
+- Cross-check references: [NCERT Class XII – Janapada](https://assets.upscyatra.in/ncert-books/history/NCERT-Class-12-History-Part-1%20%281%29.pdf), [Reserve Bank of India – ancient coinage](https://www.rbi.org.in/commonman/English/Currency/Scripts/Ancient.aspx/Home.aspx), [India Code – Bengal Regulations of 1793](https://www.indiacode.nic.in/bitstream/123456789/19146/1/a1874-15.pdf), and [Delhi Archives – 1911 capital announcement](https://delhiarchives.delhi.gov.in/archives/history).
+- Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
+- Current count after Batch 11: **History 341 / 500**; **758 questions** across all six subjects. The target is still in progress.
 
 ## Run locally
 
