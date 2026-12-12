@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 161 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, and 47 from 2022 Annual), bringing the current local total to **661** (History **244**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 193 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, and 32 from 2021 Set E), bringing the current local total to **693** (History **276**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 661 local questions comprise the original 500-question curated practice bank plus 161 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 693 local questions comprise the original 500-question curated practice bank plus 193 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -117,6 +117,17 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Selected details were cross-checked against reference material, including [Indian National Congress – first woman President](https://inc.in/brief-history-of-congress/1915-1925), [Humayun-Nama – Banglapedia](https://en.banglapedia.org/index.php/Humayun_Namah), and [Jahangir – Encyclopaedia Iranica](https://www.iranicaonline.org/articles/jahangir/).
 - Exact-string duplicate check against the currently loaded source rows found no duplicate question prompts.
 - Current count after Batch 04: **History 244 / 500**; **661 questions** across all six subjects. The 500-per-subject goal remains in progress.
+
+## History PYQ batch 05
+
+- Added **32 chapter-wise History PYQ adaptations** in `src/history-pyq-2021.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2021 – History (321), Set E](https://biharboardquestionpaper.com/wp-content/uploads/2025/09/BIHAR-BOARD-CLASS-12-HISTORY-321-E-2021-QUESTION-PAPER.pdf).
+- Original objective question numbers represented: 3, 4, 7, 8, 12, 14, 18, 20, 22, 27, 31, 38, 40, 47, 49, 52, 53, 54, 56, 58, 64, 66, 67, 68, 72, 75, 80, 81, 86, 89, 94, 100.
+- The scan contains handwritten answer marks; these are not treated as a verified answer key. Examples corrected in the adaptations: Q53 (Sanchi Stupa is Buddhist, not Jain); Q51 (first Buddhist council is already covered elsewhere and was not imported from this paper's incorrect Sarnath tick); Q94 uses the standard birthplace name Kundagrama near Vaishali.
+- The Mahālwari item is clarified: the 1833 settlement in the North-Western Provinces was put into effect under Lord William Bentinck on the basis of Holt Mackenzie's proposals.
+- Selected cross-checks: [official INC session archive – 1916 Lucknow president](https://inc.in/congress-sandesh/archives/synopsis-of-plenary-sessions-from-1885-to-2018), [Gandhi Heritage Portal – Gandhi-Irwin Pact](https://gandhiheritageportal.org/gandhi-irwin-pact), [IGNOU – Ayagar system](https://www.egyankosh.ac.in/bitstream/123456789/73304/1/Unit-7.pdf), [INFLIBNET – Delhi Sultanate coinage / Jital](https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001738/M023986/LM/1507699489P09-M24-CoinsofDelhiSultanate-LM.pdf).
+- Exact-string duplicate check against the currently loaded question rows found no duplicate prompts in this batch.
+- Current count after Batch 05: **History 276 / 500**; **693 questions** across all six subjects. The target remains in progress.
 
 ## Run locally
 
