@@ -534,3 +534,13 @@ textarea:focus{background:#0d192e;border-color:#8098ff;box-shadow:0 0 0 4px #708
 @media(prefers-reduced-motion:reduce){
  .app-enter,.unlock-scene.is-unlocking *{animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+
+/* Source-linked History PYQ label */
+.question-meta .pyq-source-tag{
+ display:inline-flex;align-items:center;gap:4px;padding:4px 7px;border:1px solid #28617d;
+ border-radius:6px;background:linear-gradient(110deg,#102d43,#17344b);color:#a9e7ff;
+ font:700 8px 'Inter',sans-serif;letter-spacing:.15px;text-decoration:none;transition:background .18s,border-color .18s,transform .18s;
+}
+.question-meta .pyq-source-tag:hover{background:#194460;border-color:#55bde5;transform:translateY(-1px)}
+@media(max-width:600px){.question-meta .pyq-source-tag{font-size:7px;padding:4px 5px}}
