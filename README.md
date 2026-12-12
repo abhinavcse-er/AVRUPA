@@ -24,9 +24,11 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- A 30-question original practice bank (five MCQs per selected subject) with explanations.
-- Quick-practice mode with instant feedback.
-- Shuffled timed mini-mocks: 20 mixed-subject questions or a subject-specific mini-quiz.
+- A 500-question curated objective bank across six Arts subjects: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83.
+- Every question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
+- Topic-wise and subject-wise filters with 25-question progressive loading.
+- Quick-practice mode with instant feedback and chapter/topic filters.
+- Shuffled 20-question timed mini-mocks drawn from the currently selected subject/topic or the full bank.
 - Result summary, accuracy percentage, answer review and explanations.
 - Browser-local notes and completed-topic tracking.
 - Responsive dark navy/indigo UI; Inter + Noto Sans Devanagari.
@@ -49,10 +51,29 @@ The portal's 20-question / 20-minute test is a **custom mini-mock**, not a full 
 
 ## Current limitations
 
-- The question bank is an initial 30-question set, not a complete chapter-wise question bank and not labelled as past-year questions.
+- The 500-question set is a curated practice bank, not 500 verbatim official PYQs. Questions and answers should be checked against the latest prescribed textbook and official paper; the bank can be expanded and teacher-reviewed further.
 - Video buttons open YouTube search results; they are not curated individual lectures.
 - Notes and progress are saved only in the current browser.
 - The access key is checked in frontend code and is not secure for public production use. Server-side access validation and cloud sync are required before public production use.
+
+
+## Question-bank reference sites
+
+The question-bank chapter coverage and exam-style patterns were checked against these independent educational references:
+
+- [BiharStudySync – History 2026 objectives](https://biharstudysync.in/bihar-board/12th/history/previous-year/2026/objective-questions)
+- [BiharStudySync – Political Science 2026 objectives](https://biharstudysync.in/bihar-board/12th/political-science/previous-year/2026/objective-questions)
+- [BiharStudySync – Geography 2026 objectives](https://biharstudysync.in/bihar-board/12th/geography/previous-year/2026/objective-questions)
+- [BiharStudySync – Home Science 2026 objectives](https://biharstudysync.in/bihar-board/12th/home-science/previous-year/2026/objective-questions)
+- [BiharStudySync – Hindi chapter-wise objective index](https://biharstudysync.in/bihar-board/12th/hindi)
+- [Shiwam's Classes – History chapter-wise PYQ index](https://shiwamsclass.com/bihar-board/class-12/history/)
+- [Shiwam's Classes – Political Science chapter-wise index](https://shiwamsclass.com/bihar-board/class-12/political-science/)
+- [Shiwam's Classes – English chapter-wise PYQ index](https://shiwamsclass.com/bihar-board/class-12/english/)
+- [BSEB Portal – History objective index](https://www.bsebportal.in/bihar-board-class-12-history-objective-questions/)
+- [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
+- [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
+
+These are third-party study resources, not BSEB's official website. They were used as supplementary references for chapter coverage and question style. PragyaPath's 500 questions are curated/reworked practice questions and are not represented as 500 exact official previous-year questions.
 
 ## Run locally
 
