@@ -544,3 +544,49 @@ textarea:focus{background:#0d192e;border-color:#8098ff;box-shadow:0 0 0 4px #708
 }
 .question-meta .pyq-source-tag:hover{background:#194460;border-color:#55bde5;transform:translateY(-1px)}
 @media(max-width:600px){.question-meta .pyq-source-tag{font-size:7px;padding:4px 5px}}
+
+
+/* Login access-key row: keep leading lock, input text and visibility control on one axis */
+.gate .key-input{
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-height:54px;
+  padding:0 13px;
+}
+.gate .key-input>svg{
+  display:block;
+  flex:0 0 18px;
+  width:18px;
+  height:18px;
+  align-self:center;
+  margin:0;
+  transform:none;
+}
+.gate .key-input>input{
+  display:block;
+  flex:1 1 auto;
+  min-width:0;
+  width:0;
+  height:22px;
+  margin:0;
+  padding:0;
+  line-height:22px;
+  align-self:center;
+}
+.gate .key-input>.key-visibility{
+  display:grid;
+  place-items:center;
+  flex:0 0 34px;
+  width:34px;
+  height:34px;
+  margin:0;
+  align-self:center;
+}
+.gate .key-input>.key-visibility>svg{
+  display:block;
+  width:18px;
+  height:18px;
+  margin:0;
+}
