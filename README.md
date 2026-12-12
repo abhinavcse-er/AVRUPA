@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 234 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, and 15 from 2019 Annual), bringing the current local total to **734** (History **317**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 244 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, and 10 from 2018 Annual), bringing the current local total to **744** (History **327**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 734 local questions comprise the original 500-question curated practice bank plus 234 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 744 local questions comprise the original 500-question curated practice bank plus 244 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -149,6 +149,17 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Cross-check references include [Cambridge University Press – Choudhary Rahmat Ali and the 1933 Pakistan pamphlet](https://www.cambridge.org/core/books/abs/muslims-against-the-muslim-league/choudhary-rahmat-ali-and-his-political-imagination-pak-plan-and-the-continent-of-dinia/20E77B5DA8462AE0DB44711CBC72599D), [IGNOU – Ashoka's Dhamma policy](https://egyankosh.ac.in/bitstream/123456789/20146/1/Unit-21.pdf), [PIB – Champaran Satyagraha in Bihar](https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=3&relid=160650), [Fa-Hien during Chandragupta II](https://www.pmfias.com/fa-hien-travelled-during-chandragupta-ii-reign-pyq-2025/), [Mumbai City district – Gateway of India architecture](https://mumbaicity.gov.in/en/tourist-place/gateway-of-india/), [Pakistan Prime Minister's Office – Liaquat Ali Khan](https://pmo.gov.pk/former_pms.php), [NCERT – women devotees in Bhakti traditions](https://philoid.com/ncert/chapter/lehs202), [Jainpedia – Mahavira and the five vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/), and [Bihar Government – Pir Ali in the 1857 Patna revolt](https://betastate.bihar.gov.in/iprdwebsite/aboutus).
 - Exact-string duplicate check against every currently loaded local question file found **zero duplicates** in this batch.
 - Current count after Batch 07: **History 317 / 500**; **734 questions** across all six subjects. The 500-per-subject target remains incomplete.
+
+## History PYQ batch 08
+
+- Added **10 chapter-wise History PYQ adaptations** in `src/history-pyq-2018.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2018 – History (321), Section A](https://bsebresult.in/wp-content/uploads/2024/12/bihar-board-class-12-history-2018.pdf).
+- Original objective question numbers represented: 4, 6, 8, 9, 10, 14, 21, 22, 28, 35.
+- Repeated questions from the 2018 scan were omitted where the same fact already exists in newer local batches—for example, the R.D. Banerji/Mohenjo-daro fact was retained as new, but Virupaksha temple–Hampi, the fourth Buddhist council/Kanishka, the Ayangar system, Nizamuddin Auliya's Chishti affiliation, Doctrine of Lapse/Dalhousie, Lord Canning in 1857, the 1919 reforms, and other repeated items were skipped where already covered.
+- The ten prompts are adapted into concise Hindi and each practice card links to the scanned 2018 annual paper with its original question number.
+- Cross-check references include [ASI Annual Report – R. D. Banerji and Mohenjo-daro](https://indike.org/pramana/inp.archaeology.asi.ar.1925-26.c4.s2), [SCERT – Samudragupta as the 'Napoleon of India'](https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_History_EM_Text.pdf), [NCERT – eight forms of marriage](https://philoid.com/ncert/chapter/lehs103), [IGNCA – Mahabharata war narrative](https://ignca.gov.in/Online-Books-journals/Purana2004Vol-2.pdf), [IGNOU – Kabir and Ramananda](https://egyankosh.ac.in/bitstream/123456789/48764/1/Block-2.pdf), and [Oxford Academic – Megasthenes as envoy to Chandragupta Maurya](https://academic.oup.com/edited-volume/61673/chapter-abstract/549654999).
+- Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
+- Current count after Batch 08: **History 327 / 500**; **744 questions** across all six subjects. The per-subject target remains in progress.
 
 ## Run locally
 
