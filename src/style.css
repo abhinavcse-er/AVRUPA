@@ -399,3 +399,15 @@ textarea:focus{background:#0d192e;border-color:#8098ff;box-shadow:0 0 0 4px #708
 .topic-filter select{max-width:260px;min-width:170px;padding:7px 28px 7px 9px;border:1px solid #465e83;border-radius:7px;background:#1b2d4a;color:#edf3ff;font:600 10px 'Inter','Noto Sans Devanagari',sans-serif;outline:none}
 .topic-filter select:focus{border-color:#91a8ff;box-shadow:0 0 0 3px #829cff22}
 @media(max-width:650px){.topic-filter{width:100%;justify-content:space-between}.topic-filter select{max-width:72%;flex:1}}
+
+/* Expanded 500-question practice bank */
+.bank-sources{margin:14px 0 18px;padding:14px 16px;border:1px solid #354a69;border-radius:11px;background:#111e33}
+.bank-sources>strong{font-size:11px;color:#e3ebff;letter-spacing:.2px}
+.bank-sources p{margin:6px 0 10px;color:#aabbd4;font-size:10px;line-height:1.65}
+.bank-sources>div{display:flex;flex-wrap:wrap;gap:7px}
+.bank-sources a{display:inline-flex;padding:6px 9px;border:1px solid #354d71;border-radius:7px;background:#192b47;color:#b9caff;text-decoration:none;font-size:9px;line-height:1.4}
+.bank-sources a:hover{border-color:#8ba3e8;color:#fff;background:#20385b}
+.question-pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:15px 0 22px;padding:12px 14px;border:1px solid #354966;border-radius:11px;background:#111e34}
+.question-pagination>span{font-size:10px;color:#9eafc8}
+.question-pagination .primary{padding:9px 12px;font-size:10px}
+@media(max-width:650px){.bank-sources{padding:12px}.bank-sources>div{display:grid;grid-template-columns:1fr}.question-pagination{align-items:stretch;flex-direction:column}.question-pagination .primary{justify-content:center}}
