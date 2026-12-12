@@ -6,12 +6,13 @@ import {historyQuestions,politicalQuestions} from './bank-history-pol';
 import {historyExtraQuestions,geographyQuestions,homeScienceQuestions} from './bank-geo-hs';
 import {historyPyqQuestions} from './history-pyq';
 import {historyPyq2025Questions} from './history-pyq-2025';
+import {historyPyq2023Questions} from './history-pyq-2023';
 const KEY='avrupa';
 const TODAY=new Intl.DateTimeFormat('en-IN',{weekday:'long',day:'2-digit',month:'long',year:'numeric'}).format(new Date());
 const subjectIconMap={HIN:Languages,ENG:BookOpenText,HIS:Landmark,POL:Scale,GEO:Globe,HSC:House};
 function SubjectIcon({id,size=21}){const Icon=subjectIconMap[id]||BookOpen;return <Icon size={size} strokeWidth={1.85} aria-hidden="true"/>;}
 
-const questionBank=[...starterQuestionBank,...hindiQuestions,...englishQuestions,...historyQuestions,...historyExtraQuestions,...historyPyqQuestions,...historyPyq2025Questions,...politicalQuestions,...geographyQuestions,...homeScienceQuestions];
+const questionBank=[...starterQuestionBank,...hindiQuestions,...englishQuestions,...historyQuestions,...historyExtraQuestions,...historyPyqQuestions,...historyPyq2025Questions,...historyPyq2023Questions,...politicalQuestions,...geographyQuestions,...homeScienceQuestions];
 const questionTarget=500;
 const subjectQuestionCounts=subjects.map(s=>({id:s.id,name:s.name,count:questionBank.filter(q=>q.subject===s.id).length}));
 export default function App(){
