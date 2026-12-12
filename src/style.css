@@ -393,3 +393,9 @@ textarea:focus{background:#0d192e;border-color:#8098ff;box-shadow:0 0 0 4px #708
 .exam-pattern{padding:14px 16px;margin:-5px 0 15px;border:1px solid #364b6b;border-radius:11px;background:#101e34}
 .exam-pattern p{font-size:11px;line-height:1.75;color:#c0cde0;margin:7px 0 0}
 @media(max-width:650px){.exam-pattern{padding:12px}.exam-pattern p{font-size:10px}}
+
+/* Topic filter for focused revision */
+.topic-filter{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid #354a6c;border-radius:10px;background:#111f36;color:#aebfda;font-size:10px}
+.topic-filter select{max-width:260px;min-width:170px;padding:7px 28px 7px 9px;border:1px solid #465e83;border-radius:7px;background:#1b2d4a;color:#edf3ff;font:600 10px 'Inter','Noto Sans Devanagari',sans-serif;outline:none}
+.topic-filter select:focus{border-color:#91a8ff;box-shadow:0 0 0 3px #829cff22}
+@media(max-width:650px){.topic-filter{width:100%;justify-content:space-between}.topic-filter select{max-width:72%;flex:1}}
