@@ -20,6 +20,9 @@ export const subjects = [
     sourceLabel: "Hindi chapter-wise reference",
     sourceUrl: "https://bsebresult.in/arts-hindi-syllabus/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/106_Hindi_125_206_224.pdf",
+    previousPaperUrl: "https://bsebresult.in/wp-content/uploads/2025/02/bihar-board-class-12-hindi-306-331-set-j-2025.pdf",
+    answerKeyUrl: "https://bsebresult.in/wp-content/uploads/2025/02/306-HINDI-2025.pdf",
+    previousPaperSet: "2025 · Arts · Set J",
     modelPaperLabel: "Official BSEB 2026 Hindi model paper (IA code differs; use as a common-language reference)",
     chapters: [
       "गद्यखंड · बातचीत — बालकृष्ण भट्ट",
@@ -74,6 +77,9 @@ export const subjects = [
     sourceLabel: "English 2026–27 syllabus reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-english-syllabus-2026-27/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/105_English.pdf",
+    previousPaperUrl: "https://bsebresult.in/wp-content/uploads/2025/02/bihar-board-class-12-english-305-330-set-h-2025.pdf",
+    answerKeyUrl: "https://bsebresult.in/wp-content/uploads/2025/02/305-ARTS-ENGLISH-2025.pdf",
+    previousPaperSet: "2025 · Arts · Set H",
     modelPaperLabel: "Official BSEB 2026 English model paper (IA code differs; use as a common-language reference)",
     chapters: [
       "Rainbow Part II · Prose · Indian Civilization and Culture",
@@ -135,6 +141,9 @@ export const subjects = [
     sourceLabel: "History 2026–27 chapter-wise reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-history-syllabus-2026-27/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/321_History.pdf",
+    previousPaperUrl: "https://bsebresult.in/wp-content/uploads/2025/02/bihar-board-class-12-history-321-set-a-2025.pdf",
+    answerKeyUrl: "https://bsebresult.in/wp-content/uploads/2025/02/321-History-2025-PDF.pdf",
+    previousPaperSet: "2025 · Arts · Set A",
     chapters: [
       "प्राचीन भारत · ईंटें, मनके तथा अस्थियाँ — हड़प्पा सभ्यता",
       "प्राचीन भारत · राजा, किसान और नगर — आरंभिक राज्य और अर्थव्यवस्थाएँ",
@@ -166,6 +175,9 @@ export const subjects = [
     sourceLabel: "Arts 2026–27 subject-wise syllabus reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-arts-all-subjects-syllabus-and-exam-pattern/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/322_Political%20Science.pdf",
+    previousPaperUrl: "https://bsebresult.in/wp-content/uploads/2025/02/bihar-board-class-12-political-science-322-set-g-2025.pdf",
+    answerKeyUrl: "https://bsebresult.in/wp-content/uploads/2025/02/322-Political-Science-2025.pdf",
+    previousPaperSet: "2025 · Arts · Set G",
     chapters: [
       "समकालीन विश्व राजनीति · शीत युद्ध का दौर",
       "समकालीन विश्व राजनीति · दो ध्रुवीयता का अंत",
@@ -199,6 +211,9 @@ export const subjects = [
     sourceLabel: "Arts 2026–27 Geography chapter reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-arts-all-subjects-syllabus-and-exam-pattern/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/323_Geography.pdf",
+    previousPaperUrl: "https://bsebresult.in/wp-content/uploads/2025/02/bihar-board-class-12-geography-323-set-g-2025.pdf",
+    answerKeyUrl: "https://bsebresult.in/wp-content/uploads/2025/02/323-GEOGRAPHY-2025.pdf",
+    previousPaperSet: "2025 · Arts · Set G",
     practical: "मानचित्र कार्य, आँकड़ों का प्रस्तुतीकरण और निर्धारित प्रायोगिक कार्य",
     chapters: [
       "मानव भूगोल · प्रकृति एवं विषय-क्षेत्र",
@@ -237,6 +252,8 @@ export const subjects = [
     sourceLabel: "Home Science 2026–27 syllabus reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-home-science-syllabus-2026-27/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/319_Home%20science.pdf",
+    previousPaperUrl: "https://bsebresult.in/wp-content/uploads/2025/02/bihar-board-class-12-home-science-319-set-b-2025.pdf",
+    previousPaperSet: "2025 · Arts · Set B",
     practical: "प्रायोगिक परीक्षा: 30 अंक · निर्धारित कार्यों की सूची विद्यालय की practical file से मिलाएँ",
     chapters: [
       "बाल विकास · शिशुओं को जानिए (0–6 वर्ष): विकास की आवश्यक जानकारी",
