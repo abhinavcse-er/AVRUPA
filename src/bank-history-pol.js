@@ -1,4 +1,4 @@
-const make = (subject, rows) => rows.map(([topic,q,o,a,e],i)=>({id:`${subject}-EXT-${String(i+1).padStart(3,'0')}`,subject,topic,q,o,a,e,kind:"curated-practice"}));
+const make = (subject, rows) => rows.map(([topic,q,o,a,e],i) => { const shift=(i*3+subject.charCodeAt(0))%4; const options=o.map((_,j)=>o[(j+shift)%4]); return {id:subject+"-EXT-"+String(i+1).padStart(3,"0"),subject,topic,q,o:options,a:(a-shift+4)%4,e,kind:"curated-practice"}; });
 
 const historyRows = [
 ["हड़प्पा सभ्यता","हड़प्पा स्थल लोथल वर्तमान में किस राज्य में है?",["गुजरात","राजस्थान","हरियाणा","पंजाब"],0,"लोथल गुजरात में स्थित प्रमुख हड़प्पाई स्थल है।"],
