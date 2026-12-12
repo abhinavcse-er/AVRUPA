@@ -13,12 +13,13 @@ import {historyPyq2020Questions} from './history-pyq-2020';
 import {historyPyq2019Questions} from './history-pyq-2019';
 import {historyPyq2018Questions} from './history-pyq-2018';
 import {historyPyq2017Questions} from './history-pyq-2017';
+import {historyPyq2016Questions} from './history-pyq-2016';
 const KEY='avrupa';
 const TODAY=new Intl.DateTimeFormat('en-IN',{weekday:'long',day:'2-digit',month:'long',year:'numeric'}).format(new Date());
 const subjectIconMap={HIN:Languages,ENG:BookOpenText,HIS:Landmark,POL:Scale,GEO:Globe,HSC:House};
 function SubjectIcon({id,size=21}){const Icon=subjectIconMap[id]||BookOpen;return <Icon size={size} strokeWidth={1.85} aria-hidden="true"/>;}
 
-const questionBank=[...starterQuestionBank,...hindiQuestions,...englishQuestions,...historyQuestions,...historyExtraQuestions,...historyPyqQuestions,...historyPyq2025Questions,...historyPyq2023Questions,...historyPyq2022Questions,...historyPyq2021Questions,...historyPyq2020Questions,...historyPyq2019Questions,...historyPyq2018Questions,...historyPyq2017Questions,...politicalQuestions,...geographyQuestions,...homeScienceQuestions];
+const questionBank=[...starterQuestionBank,...hindiQuestions,...englishQuestions,...historyQuestions,...historyExtraQuestions,...historyPyqQuestions,...historyPyq2025Questions,...historyPyq2023Questions,...historyPyq2022Questions,...historyPyq2021Questions,...historyPyq2020Questions,...historyPyq2019Questions,...historyPyq2018Questions,...historyPyq2017Questions,...historyPyq2016Questions,...politicalQuestions,...geographyQuestions,...homeScienceQuestions];
 const questionTarget=500;
 const subjectQuestionCounts=subjects.map(s=>({id:s.id,name:s.name,count:questionBank.filter(q=>q.subject===s.id).length}));
 export default function App(){
