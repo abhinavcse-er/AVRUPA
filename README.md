@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 219 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, and 26 from 2020 Annual), bringing the current local total to **719** (History **302**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 234 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, and 15 from 2019 Annual), bringing the current local total to **734** (History **317**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 719 local questions comprise the original 500-question curated practice bank plus 219 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 734 local questions comprise the original 500-question curated practice bank plus 234 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -138,6 +138,17 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Selected facts cross-checked against references: [IGNCA – Niccolò Conti’s early Vijayanagara visit](https://ignca.gov.in/Asi_data/41498.pdf), [IGNOU – Ryotwari system in Madras](https://egyankosh.ac.in/bitstream/123456789/73857/1/Unit-6.pdf), [National Health Mission – tobacco control history and Jahangir’s prohibition](https://www.nhm.gov.in/NTCP/Surveys-Reports-Publications/Report_on_Tobacco_Control_in_India.pdf), [UNESCO – India Gate / New Delhi urban context](https://whc.unesco.org/en/list/233/), and [Victoria Memorial Hall – Ain-i-Akbari author](https://museumsofindia.gov.in/repository/record/vmh_kol-R553-C205-2901).
 - Exact-string duplicate check found one repeated Non-Cooperation question; it was removed before integration. No exact duplicates remain in this batch.
 - Current count after Batch 06: **History 302 / 500**; **719 questions** across all six subjects. The 500-per-subject target is still in progress.
+
+## History PYQ batch 07
+
+- Added **15 chapter-wise History PYQ adaptations** in `src/history-pyq-2019.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2019 – History (321), Section A](https://biharboardquestionpaper.com/wp-content/uploads/2025/09/bihar-board-class-12-history-2019-question-paper.pdf).
+- Original objective question numbers represented: 8, 13, 17, 18, 20, 22, 27, 30, 33, 34, 36, 38, 47, 48, 50.
+- Repeated facts already present in the local question bank were deliberately skipped (for example, Fatehpur Sikri as capital, Delhi Chalo, Harappan Bronze Age, Dandi March year, Goa 1510, Indica author, Non-Cooperation start year and Mahavira/Jain basics).
+- Question wording is adapted into concise Hindi. Each practice card links to the scanned 2019 annual paper and displays the original question number.
+- Cross-check references include [Cambridge University Press – Choudhary Rahmat Ali and the 1933 Pakistan pamphlet](https://www.cambridge.org/core/books/abs/muslims-against-the-muslim-league/choudhary-rahmat-ali-and-his-political-imagination-pak-plan-and-the-continent-of-dinia/20E77B5DA8462AE0DB44711CBC72599D), [IGNOU – Ashoka's Dhamma policy](https://egyankosh.ac.in/bitstream/123456789/20146/1/Unit-21.pdf), [PIB – Champaran Satyagraha in Bihar](https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=3&relid=160650), [Fa-Hien during Chandragupta II](https://www.pmfias.com/fa-hien-travelled-during-chandragupta-ii-reign-pyq-2025/), [Mumbai City district – Gateway of India architecture](https://mumbaicity.gov.in/en/tourist-place/gateway-of-india/), [Pakistan Prime Minister's Office – Liaquat Ali Khan](https://pmo.gov.pk/former_pms.php), [NCERT – women devotees in Bhakti traditions](https://philoid.com/ncert/chapter/lehs202), [Jainpedia – Mahavira and the five vows](https://jainpedia.org/article/themes/principles/jain-beliefs/vows/), and [Bihar Government – Pir Ali in the 1857 Patna revolt](https://betastate.bihar.gov.in/iprdwebsite/aboutus).
+- Exact-string duplicate check against every currently loaded local question file found **zero duplicates** in this batch.
+- Current count after Batch 07: **History 317 / 500**; **734 questions** across all six subjects. The 500-per-subject target remains incomplete.
 
 ## Run locally
 
