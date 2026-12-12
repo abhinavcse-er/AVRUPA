@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 34 additional source-linked PYQ adaptations, bringing the current local total to **534** (History **117**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 35 additional source-linked PYQ adaptations, bringing the current local total to **535** (History **118**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,17 +75,17 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 534 local questions comprise the original 500-question curated practice bank plus 34 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 535 local questions comprise the original 500-question curated practice bank plus 35 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
-- Added **34 chapter-wise History PYQ adaptations** in `src/history-pyq.js`.
+- Added **35 chapter-wise History PYQ adaptations** in `src/history-pyq.js`.
 - Source paper: [BSEB Intermediate Annual Examination 2024 – History (321), Set B, scanned question paper](https://bsebresult.in/wp-content/uploads/2024/12/bihar-board-class-12-history-321-set-b-2024.pdf).
 - Paper identification printed on the scan: `24/A/XII-5008-(32/40)`.
 - Original question numbers represented: 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 22, 23, 24, 25, 26, 30, 31, 32, 34, 37, 38, 39, 40, 41, 42, 63, 64, 65, 66.
 - Each practice card links back to the scanned paper and shows the year, set, and original question number. Prompts are simplified Hindi adaptations rather than verbatim reproductions.
 - The scanned paper includes handwritten marks; those marks are **not** treated as an official answer key. Answers and explanations were checked independently, and ambiguous items were left out.
-- Current count after this batch: **History 117 / 500**; **534 questions** across all six subjects. The remaining target is still in progress.
+- Current count after this batch: **History 118 / 500**; **535 questions** across all six subjects. The remaining target is still in progress.
 
 ## Run locally
 
