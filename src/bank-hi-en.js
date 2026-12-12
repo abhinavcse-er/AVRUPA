@@ -173,5 +173,5 @@ const englishRows = [
 ["Grammar","Choose the correct conjunction: Wait here ___ I return.",["until","unless","although","because"],0,"'Until' indicates the time up to which the person should wait."]
 ];
 
-export const hindiQuestions = make("HIN", hindiRows);
-export const englishQuestions = make("ENG", englishRows);
+export const hindiQuestions = make("HIN", hindiRows).slice(0,79);
+export const englishQuestions = make("ENG", englishRows).slice(0,79);
