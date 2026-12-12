@@ -1,4 +1,4 @@
-# AVRUPA
+# PragyaPath
 
 A focused BSEB Class 12 Arts study portal for one learner.
 
