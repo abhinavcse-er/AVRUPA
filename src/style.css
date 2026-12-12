@@ -387,3 +387,7 @@ textarea:focus{background:#0d192e;border-color:#8098ff;box-shadow:0 0 0 4px #708
   .paper-subject-head{align-items:flex-start;padding:14px}
   .paper-subject-head h3{font-size:17px!important}
 }
+
+.exam-pattern{padding:14px 16px;margin:-5px 0 15px;border:1px solid #364b6b;border-radius:11px;background:#101e34}
+.exam-pattern p{font-size:11px;line-height:1.75;color:#c0cde0;margin:7px 0 0}
+@media(max-width:650px){.exam-pattern{padding:12px}.exam-pattern p{font-size:10px}}
