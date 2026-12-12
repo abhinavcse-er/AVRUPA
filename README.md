@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 71 source-linked PYQ adaptations (35 from 2024 Set B and 36 from 2025 Set A), bringing the current local total to **571** (History **154**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 114 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, and 43 from 2023 Annual), bringing the current local total to **614** (History **197**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 571 local questions comprise the original 500-question curated practice bank plus 71 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 614 local questions comprise the original 500-question curated practice bank plus 114 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -97,6 +97,16 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Questions are adapted into concise Hindi and each card links to the scanned source with its original year, set, and question number.
 - NCERT cross-check references used for chapter facts include [Harappan civilisation](https://philoid.com/ncert/chapter/lehs101), [Vijayanagara](https://philoid.com/index.php/ncert/chapter/lehs203), and [the Class XII history textbook collection](https://philoid.com/ncert).
 - Current count after Batch 02: **History 154 / 500**; **571 questions** across all six subjects. The per-subject target remains incomplete.
+
+## History PYQ batch 03
+
+- Added **43 chapter-wise History PYQ adaptations** in `src/history-pyq-2023.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2023 – History (321), Section A](https://bsebresult.in/wp-content/uploads/2024/12/BIHAR-BOARD-CLASS-12-HISTORY-2023.pdf).
+- Original objective question numbers represented: 3, 4, 5, 10, 14, 15, 16, 17, 18, 21, 22, 23, 24, 28, 30, 32, 33, 34, 35, 37, 40, 42, 43, 46, 47, 48, 49, 50, 61, 63, 72, 73, 75, 78, 80, 83, 85, 86, 87, 93, 95, 96, 97.
+- Question prompts are adapted into Hindi and each practice card links to the scanned paper with its original question number. The 1872 census item is explicitly clarified as the first **non-synchronous** census, distinguishing it from the first regular synchronous decennial census in 1881.
+- Answers were cross-checked against independent reference material, including [Census of India](https://www.censusindia.gov.in/census.website/en/node/325), [Indian Railways / PIB](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158187&id=158187&lang=2&reg=48), [Indian National Congress – Subhas Chandra Bose as President](https://inc.in/congress-sandesh/tribute/subhas-chandra-bose-as-congress-president), [NCERT – Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf), [NCERT – Kinship, Caste and Class](https://philoid.com/ncert/chapter/lehs103), [Government of India – Gandhi chronology](https://www.gandhismriti.gov.in/more/chronology-mahatma-gandhi), [SGPC – Guru Nanak Sahib](https://new.sgpc.net/ten-guru-sahibs/guru-nanak-sahib/), and [UNESCO – Hampi](https://whc.unesco.org/en/list/241/).
+- Exact-string duplicate check against the currently loaded source rows found no duplicate question prompts. Similar-topic questions are kept only where the tested fact is different.
+- Current count after Batch 03: **History 197 / 500**; **614 questions** across all six subjects. The 500-per-subject goal remains in progress.
 
 ## Run locally
 
