@@ -1,4 +1,4 @@
-const make = (subject, rows) => rows.map(([topic,q,o,a,e],i)=>({id:`${subject}-EXT-${String(i+1).padStart(3,'0')}`,subject,topic,q,o,a,e,kind:"curated-practice"}));
+const make = (subject, rows) => rows.map(([topic,q,o,a,e],i) => { const shift=(i*3+subject.charCodeAt(0))%4; const options=o.map((_,j)=>o[(j+shift)%4]); return {id:subject+"-EXT-"+String(i+1).padStart(3,"0"),subject,topic,q,o:options,a:(a-shift+4)%4,e,kind:"curated-practice"}; });
 
 const hindiRows = [
 ["बातचीत","'बातचीत' पाठ के लेखक कौन हैं?",["बालकृष्ण भट्ट","रामधारी सिंह दिनकर","मोहन राकेश","नामवर सिंह"],0,"'बातचीत' के लेखक बालकृष्ण भट्ट हैं।"],
