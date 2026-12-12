@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 250 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, 10 from 2018 Annual, and 6 from 2017 Annual), bringing the current local total to **750** (History **333**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 254 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, 10 from 2018 Annual, 6 from 2017 Annual, and 4 from 2016 Annual), bringing the current local total to **754** (History **337**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 750 local questions comprise the original 500-question curated practice bank plus 250 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 754 local questions comprise the original 500-question curated practice bank plus 254 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -171,6 +171,17 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Selected cross-checks: [NCERT – five books of Ain-i-Akbari](https://www.ncert.nic.in/textbook/pdf/lehs204.pdf), [IGNOU – Sher Shah's revenue system](https://egyankosh.ac.in/bitstream/123456789/66570/1/Block-6.pdf), [NCERT – Vijayanagara rulers called rayas](https://philoid.com/index.php/ncert/chapter/lehs203), [Indian Railways / PIB – first passenger train in 1853](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158187&id=158187&lang=2&reg=48), [Ministry of External Affairs – Cabinet Mission](https://www.mea.gov.in/Images/attach/amb/Volume_17_02.pdf), and [UK legislation – Indian Independence Act, 18 July 1947](https://www.legislation.gov.uk/ukpga/Geo6/10-11/30).
 - Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
 - Current count after Batch 09: **History 333 / 500**; **750 questions** across all six subjects. The per-subject target remains in progress.
+
+## History PYQ batch 10
+
+- Added **4 distinct chapter-wise History PYQ adaptations** in `src/history-pyq-2016.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2016 – History (321)](https://www.bsebstudy.com/papers/bihar-board-class-12-history-2016.pdf).
+- Original question numbers represented: 14, 21, 27, 34.
+- Added facts: Qutb Minar was started by Qutb-ud-Din Aibak and extended by Iltutmish; Bairam Khan was Akbar's regent; Elizabeth I granted the East India Company its charter in 1600; C. Rajagopalachari was the last Governor-General of independent India.
+- Repeated facts from the paper were deliberately omitted, including Great Bath, Ashoka's Dhamma, Samudragupta, Arthashastra, Fourth Buddhist Council, Vijayanagara's foundation, Mahavira's fifth vow, Poona Pact and already-loaded 1857 facts.
+- Cross-check references: [Archaeological Survey of India – Qutb Minar](https://asi.nic.in/pages/WorldHeritageQutbMinar), [history of Akbar and Bairam Khan's regency](https://www.egyankosh.ac.in/bitstream/123456789/22068/1/Unit-21.pdf), [IGNCA – Elizabeth I's Company charter, 31 December 1600](https://ignca.gov.in/Asi_data/13961.pdf), and [Press Information Bureau – C. Rajagopalachari](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082870&lang=2&noshow=1&reg=48).
+- Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
+- Current count after Batch 10: **History 337 / 500**; **754 questions** across all six subjects. The 500-per-subject target is still in progress.
 
 ## Run locally
 
