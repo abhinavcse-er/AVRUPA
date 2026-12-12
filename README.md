@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 193 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, and 32 from 2021 Set E), bringing the current local total to **693** (History **276**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 219 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, and 26 from 2020 Annual), bringing the current local total to **719** (History **302**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 693 local questions comprise the original 500-question curated practice bank plus 193 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 719 local questions comprise the original 500-question curated practice bank plus 219 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -128,6 +128,16 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Selected cross-checks: [official INC session archive – 1916 Lucknow president](https://inc.in/congress-sandesh/archives/synopsis-of-plenary-sessions-from-1885-to-2018), [Gandhi Heritage Portal – Gandhi-Irwin Pact](https://gandhiheritageportal.org/gandhi-irwin-pact), [IGNOU – Ayagar system](https://www.egyankosh.ac.in/bitstream/123456789/73304/1/Unit-7.pdf), [INFLIBNET – Delhi Sultanate coinage / Jital](https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001738/M023986/LM/1507699489P09-M24-CoinsofDelhiSultanate-LM.pdf).
 - Exact-string duplicate check against the currently loaded question rows found no duplicate prompts in this batch.
 - Current count after Batch 05: **History 276 / 500**; **693 questions** across all six subjects. The target remains in progress.
+
+## History PYQ batch 06
+
+- Added **26 chapter-wise History PYQ adaptations** in `src/history-pyq-2020.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2020 – History](https://biharboardquestionpaper.com/wp-content/uploads/2025/09/bihar-board-class-12-history-2020-question-paper.pdf).
+- Original objective question numbers represented: 3, 5, 8, 9, 10, 11, 16, 17, 19, 20, 21, 23, 24, 26, 28, 29, 31, 33, 35, 36, 37, 44, 46, 47, 52, 59.
+- The duplicate 2020 question about the start year of the Non-Cooperation Movement was deliberately omitted because that fact already exists in the base bank.
+- Selected facts cross-checked against references: [IGNCA – Niccolò Conti’s early Vijayanagara visit](https://ignca.gov.in/Asi_data/41498.pdf), [IGNOU – Ryotwari system in Madras](https://egyankosh.ac.in/bitstream/123456789/73857/1/Unit-6.pdf), [National Health Mission – tobacco control history and Jahangir’s prohibition](https://www.nhm.gov.in/NTCP/Surveys-Reports-Publications/Report_on_Tobacco_Control_in_India.pdf), [UNESCO – India Gate / New Delhi urban context](https://whc.unesco.org/en/list/233/), and [Victoria Memorial Hall – Ain-i-Akbari author](https://museumsofindia.gov.in/repository/record/vmh_kol-R553-C205-2901).
+- Exact-string duplicate check found one repeated Non-Cooperation question; it was removed before integration. No exact duplicates remain in this batch.
+- Current count after Batch 06: **History 302 / 500**; **719 questions** across all six subjects. The 500-per-subject target is still in progress.
 
 ## Run locally
 
