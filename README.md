@@ -8,7 +8,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 
 ## Included subjects
 
-| Subject | BSEB subject code | Syllabus items in the portal |
+| Subject | BSEB subject code | Syllabus items |
 |---|---:|---:|
 | Hindi | 306 / 331 (Arts) | 38 |
 | English | 305 / 330 (Arts) | 45 |
@@ -17,36 +17,42 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 | Geography | 323 | 22 |
 | Home Science | 319 | 18 |
 
-## Current portal features
+## Current features
 
-- Complete subject-wise chapter/topic navigation for the six selected Arts subjects.
-- Searchable chapter/topic lists.
-- Chapter-specific YouTube search links.
-- Official BSEB 2026 model-paper link for each selected subject.
-- Subject code, book details and marks/practical information shown in the syllabus view.
-- Local notes and topic completion tracking.
-- Responsive dark navy/indigo interface with Inter and Noto Sans Devanagari font pairing.
-- Creator credit on the entry screen, dashboard footer and this README.
+- Subject-wise chapter/topic navigation and search.
+- Chapter-specific YouTube discovery links.
+- Subject codes, book details, marks and practical notes.
+- Official BSEB 2026 model-paper PDF links.
+- 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
+- A 30-question original practice bank (five MCQs per selected subject) with explanations.
+- Quick-practice mode with instant feedback.
+- Shuffled timed mini-mocks: 20 mixed-subject questions or a subject-specific mini-quiz.
+- Result summary, accuracy percentage, answer review and explanations.
+- Browser-local notes and completed-topic tracking.
+- Responsive dark navy/indigo UI; Inter + Noto Sans Devanagari.
+- Creator attribution on the login screen, dashboard and project documentation.
 
-## Syllabus source and verification note
+## Exam pattern reference
 
-The chapter map is compiled from current 2026–27 subject-wise references for Hindi, English, History, Geography, Political Science and Home Science. Official BSEB 2026 model papers are linked for all six subjects to cross-check board subject labels and paper formats.
+The 2026 official BSEB model papers show:
+- History (321) and Political Science (322): 100 objective questions (attempt 50), 30 short-answer questions (attempt 15), and 8 long-answer questions (attempt 4); full marks 100, duration 3h 15m.
+- Geography (323) and Home Science (319): 70 objective questions (attempt 35), 20 short-answer questions (attempt 10), and 6 long-answer questions (attempt 3); theory full marks 70, duration 3h 15m.
+- Hindi and English language papers are marked for Arts subject codes 306/331 and 305/330 respectively in the subject references; confirm the exact paper code and pattern against the student's registration details and latest BSEB issue.
 
-The public BSEB syllabus index currently still exposes a combined Class XI–XII syllabus link labelled 2023–24 and 2024–25. Therefore, the portal deliberately labels the chapter map as a current reference and advises students to compare any revised/deleted topic with the latest school/board-issued subject PDF and their registered subject codes. One Home Science chapter title is normalized where the public source wording appears garbled; match that title with the textbook contents.
+The portal's 20-question / 20-minute test is a **custom mini-mock**, not a full official BSEB paper. Subject mini-quizzes currently contain five questions each.
+
+## Paper source notes
+
+- Official BSEB 2026 model papers: https://biharboardonline.com/modelpaperinter.html
+- 2025 Arts annual papers and answer resources are hosted by an independent educational website. Set labels are shown in the portal; confirm the question-paper set before using its matching answer resource.
+- BSEB's public syllabus menu may not yet expose one consolidated 2026–27 official subject PDF for all subjects. The topic map is based on current subject-wise references and should be checked against the latest school/board-issued syllabus copy.
 
 ## Current limitations
 
-- The practice area still contains only starter MCQs; full chapter-wise question banks and timed mock tests are not yet implemented.
-- Video buttons open YouTube search results; they are not yet curated/verified individual lectures.
-- Notes and completion progress are stored in the current browser only.
-- The access key is currently checked in frontend code and is not secure for public production use. Move access validation to a server-side function before treating this as a secure private portal.
-- The current public BSEB index and subject-wise summaries do not provide one consistent, directly accessible official 2026–27 PDF set for all six subjects; use the source links in the portal and your school-issued copy as the final authority.
-
-## Official BSEB reference pages
-
-- BSEB website: https://biharboardonline.com/
-- BSEB Intermediate Model Papers: https://biharboardonline.com/modelpaperinter.html
-- BSEB syllabus page currently listed by the board: https://biharboardonline.com/files/Class_XI%20-XII_Syllabus_2023-25_and_2024-26.pdf
+- The question bank is an initial 30-question set, not a complete chapter-wise question bank and not labelled as past-year questions.
+- Video buttons open YouTube search results; they are not curated individual lectures.
+- Notes and progress are saved only in the current browser.
+- The access key is checked in frontend code and is not secure for public production use. Server-side access validation and cloud sync are required before public production use.
 
 ## Run locally
 
