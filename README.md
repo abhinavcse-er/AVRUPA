@@ -24,7 +24,7 @@ Live portal: https://abhinavcse-er.github.io/AVRUPA/
 - Subject codes, book details, marks and practical notes.
 - Official BSEB 2026 model-paper PDF links.
 - 2025 Arts annual question papers for the six selected subjects, with matching answer resources where linked.
-- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 244 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, and 10 from 2018 Annual), bringing the current local total to **744** (History **327**).
+- The base curated bank started with 500 objective questions: Hindi 84, English 84, History 83, Political Science 83, Geography 83, and Home Science 83. History now has 250 source-linked PYQ adaptations (35 from 2024 Set B, 36 from 2025 Set A, 43 from 2023 Annual, 47 from 2022 Annual, 32 from 2021 Set E, 26 from 2020 Annual, 15 from 2019 Annual, 10 from 2018 Annual, and 6 from 2017 Annual), bringing the current local total to **750** (History **333**).
 - The next question-bank target is **500 per subject (3,000 total)**. Current per-subject counts are shown honestly in the portal's Question Bank Build panel; the 500-per-subject target is not yet complete.
 - Every current question includes four options, a correct answer, and an explanation; answer positions are varied to avoid an always-A pattern.
 - Topic-wise and subject-wise filters with 25-question progressive loading.
@@ -75,7 +75,7 @@ The question-bank chapter coverage and exam-style patterns were checked against 
 - [BSEB Portal – Political Science objective index](https://www.bsebportal.in/bihar-board-class-12-political-science-objective-questions/)
 - [BSEB Portal – Home Science objective index](https://www.bsebportal.in/bihar-board-class-12-home-science-objective-questions/)
 
-These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 744 local questions comprise the original 500-question curated practice bank plus 244 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
+These are third-party study resources, not BSEB's official website. They are linked as supplementary PYQ/objective archives and for chapter coverage. Their published archive counts are not the same as the questions stored locally in PragyaPath. The current 750 local questions comprise the original 500-question curated practice bank plus 250 source-linked History PYQ adaptations. Do not treat the 500-per-subject target as completed until the portal's displayed count reaches 500 for each subject.
 
 ## History PYQ batch 01
 
@@ -160,6 +160,17 @@ These are third-party study resources, not BSEB's official website. They are lin
 - Cross-check references include [ASI Annual Report – R. D. Banerji and Mohenjo-daro](https://indike.org/pramana/inp.archaeology.asi.ar.1925-26.c4.s2), [SCERT – Samudragupta as the 'Napoleon of India'](https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_History_EM_Text.pdf), [NCERT – eight forms of marriage](https://philoid.com/ncert/chapter/lehs103), [IGNCA – Mahabharata war narrative](https://ignca.gov.in/Online-Books-journals/Purana2004Vol-2.pdf), [IGNOU – Kabir and Ramananda](https://egyankosh.ac.in/bitstream/123456789/48764/1/Block-2.pdf), and [Oxford Academic – Megasthenes as envoy to Chandragupta Maurya](https://academic.oup.com/edited-volume/61673/chapter-abstract/549654999).
 - Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
 - Current count after Batch 08: **History 327 / 500**; **744 questions** across all six subjects. The per-subject target remains in progress.
+
+## History PYQ batch 09
+
+- Added **6 chapter-wise History PYQ adaptations** in `src/history-pyq-2017.js`.
+- Source paper: [BSEB Intermediate Annual Examination 2017 – History (321)](https://www.bsebstudy.com/papers/bihar-board-class-12-history-2017.pdf).
+- Original objective question numbers represented: 15, 16, 17, 34, 38, 39.
+- The bank includes new facts on the Vijayanagara royal title *Raya*, the five books of `Ain-i-Akbari`, Sher Shah's land-revenue system, the first passenger railway, the Cabinet Mission chair, and the date of Royal Assent for the Indian Independence Act.
+- Repeated facts already loaded locally were excluded, including Mohenjo-daro's Great Bath, the Mahabharata's 18-day war, Mahavira's additional vow, Al-Biruni's association with Mahmud of Ghazni, the Hampi/Vijayanagara connection, the 1336 foundation, the Non-Cooperation/Din-i-Ilahi facts, and the 1853/1947 facts where already covered.
+- Selected cross-checks: [NCERT – five books of Ain-i-Akbari](https://www.ncert.nic.in/textbook/pdf/lehs204.pdf), [IGNOU – Sher Shah's revenue system](https://egyankosh.ac.in/bitstream/123456789/66570/1/Block-6.pdf), [NCERT – Vijayanagara rulers called rayas](https://philoid.com/index.php/ncert/chapter/lehs203), [Indian Railways / PIB – first passenger train in 1853](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158187&id=158187&lang=2&reg=48), [Ministry of External Affairs – Cabinet Mission](https://www.mea.gov.in/Images/attach/amb/Volume_17_02.pdf), and [UK legislation – Indian Independence Act, 18 July 1947](https://www.legislation.gov.uk/ukpga/Geo6/10-11/30).
+- Exact-string duplicate check against all currently loaded local question files found **zero duplicates** in this batch.
+- Current count after Batch 09: **History 333 / 500**; **750 questions** across all six subjects. The per-subject target remains in progress.
 
 ## Run locally
 
