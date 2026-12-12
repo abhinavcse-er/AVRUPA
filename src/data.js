@@ -20,6 +20,7 @@ export const subjects = [
     sourceLabel: "Hindi chapter-wise reference",
     sourceUrl: "https://bsebresult.in/arts-hindi-syllabus/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/106_Hindi_125_206_224.pdf",
+    modelPaperLabel: "Official BSEB 2026 Hindi model paper (IA code differs; use as a common-language reference)",
     chapters: [
       "गद्यखंड · बातचीत — बालकृष्ण भट्ट",
       "गद्यखंड · उसने कहा था — चंद्रधर शर्मा गुलेरी",
@@ -73,6 +74,7 @@ export const subjects = [
     sourceLabel: "English 2026–27 syllabus reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-english-syllabus-2026-27/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/105_English.pdf",
+    modelPaperLabel: "Official BSEB 2026 English model paper (IA code differs; use as a common-language reference)",
     chapters: [
       "Rainbow Part II · Prose · Indian Civilization and Culture",
       "Rainbow Part II · Prose · Bharat Is My Home",
@@ -231,11 +233,11 @@ export const subjects = [
     color: "pink",
     code: "319",
     marks: "70 theory + 30 practical",
-    books: "शारीरिक विकास · पोषण · बाल विकास · गृह प्रबंधन · वस्त्र",
+    books: "BSEB निर्धारित गृह विज्ञान पाठ्यपुस्तक · बाल विकास · पोषण · गृह प्रबंधन · वस्त्र",
     sourceLabel: "Home Science 2026–27 syllabus reference",
     sourceUrl: "https://biharboard.news/bihar-board-12th-home-science-syllabus-2026-27/",
     modelPaperUrl: "https://biharboardonline.com/files/InterModelPaper/2026/319_Home%20science.pdf",
-    practical: "प्राथमिक उपचार, पट्टियाँ, फ्रैक्चर और अन्य निर्धारित प्रायोगिक कार्य",
+    practical: "प्रायोगिक परीक्षा: 30 अंक · निर्धारित कार्यों की सूची विद्यालय की practical file से मिलाएँ",
     chapters: [
       "बाल विकास · शिशुओं को जानिए (0–6 वर्ष): विकास की आवश्यक जानकारी",
       "स्वास्थ्य · शैशवकाल के रोगों से बचाव",
