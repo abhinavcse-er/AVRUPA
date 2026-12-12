@@ -53,7 +53,7 @@ The portal's 20-question / 20-minute test is a **custom mini-mock**, not a full 
 
 ## Current limitations
 
-- The original 500-question base set is curated practice, not 500 verbatim official PYQs. The 34 History additions are simplified Hindi adaptations linked to the scanned 2024 Set B paper; they are not verbatim reproductions. Answers and explanations are independently curated, not an official BSEB answer key.
+- The original 500-question base set is curated practice, not 500 verbatim official PYQs. The 35 History additions are simplified Hindi adaptations linked to the scanned 2024 Set B paper; they are not verbatim reproductions. Answers and explanations are independently curated, not an official BSEB answer key.
 - Video buttons open YouTube search results; they are not curated individual lectures.
 - Notes and progress are saved only in the current browser.
 - The access key is checked in frontend code and is not secure for public production use. Server-side access validation and cloud sync are required before public production use.
